@@ -29,6 +29,11 @@ export const headerLinks: HeaderLink[] = [
         subhref: 'https://minsk.gov.by/ru/actual/view/209/2026.shtml',
         blank: true,
       },
+      {
+        subname: 'Кибербезопасность',
+        subhref: 'https://www.mvd.gov.by/ru/news/7021',
+        blank: true,
+      },
     ],
   },
 
